@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="https://file.garden/awJlyxKUoAW8oPo1/Meta_AI_burger_cutout_20261127_152944.png" width="200">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437391_pixian_ai.png" width="200">
 
 
 <br>
