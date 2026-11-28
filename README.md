@@ -21,6 +21,13 @@
 <br>
 <br>
 
+${\color{#A81E1E}\textsf{` get the lights outㅤ}}$
+
+${\color{#A81E1E}\textsf{and get the 𝐎𝐑𝐆𝐀𝐍𝐒 out!}}$
+
+<br>
+<br>
+
 [𝗖𝗥𝗘𝗗𝗜𝗧](https://pin.it/3jKA9H6Ah)
 
 <br>
