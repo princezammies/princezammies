@@ -21,9 +21,9 @@
 <br>
 <br>
 
-${\color{#A81E1E}\textsf{` get the lights outㅤ}}$
+${\color{#A81E1E}\textsf{` surgery time! ㅤ}}$
 
-${\color{#A81E1E}\textsf{and get the 𝐎𝐑𝐆𝐀𝐍𝐒 out!}}$
+${\color{#A81E1E}\textsf{and get the 𝐎𝐑𝐆𝐀𝐍𝐒 out.ㅤ}}$
 
 <br>
 <br>
