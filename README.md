@@ -3,7 +3,7 @@
 <br>
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=_⠀_DOCTOR_⠀_&color=F19933&style=flat" alt="lele" /> </p>
+<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=_⠀_DOCTOR_⠀_&color=A81E1E&style=flat" alt="lele" /> </p>
 
 <br>
 <br>
@@ -17,6 +17,11 @@
 <br>
 
 [𝗔𝗟𝗧](https://github.com/freehuggies)
+
+<br>
+<br>
+
+[𝗖𝗥𝗘𝗗𝗜𝗧](https://pin.it/3jKA9H6Ah)
 
 <br>
 <br>
