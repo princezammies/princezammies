@@ -25,7 +25,7 @@ ${\color{#A81E1E}\textsf{` surgery time! ㅤ}}$
 
 ${\color{#A81E1E}\textsf{and get the 𝐎𝐑𝐆𝐀𝐍𝐒 out.ㅤ}}$
 
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437403_pixian_ai.png" width="100">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437403_pixian_ai.png" width="90">
 
 <br>
 <br>
