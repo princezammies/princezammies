@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://sanimgcdn.com/u/d85dbc147375ed6e4a5919746fc125b8.png" width="200" height="~" alt="STAGE I">
+<img src="https://sanimgcdn.com/u/600a1bc8debaa9f7882fbaffb75d8061.png" width="200">
 
 <div align="center">
 <table>
