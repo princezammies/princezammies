@@ -12,7 +12,7 @@
   <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
   <tr>
     <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
-      <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437767_pixian_ai.png" width="98%" height="550" alt="image">  
+      <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437767_pixian_ai.png" width="98%" height="350" alt="image">  
 <td width="50%" valign="top" align="center" style="border: none;"> 
 
  </td>
