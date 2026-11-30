@@ -3,7 +3,7 @@
 <br>
 <br>
 
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437398_pixian_ai.png" width="30" alt="doctor"> <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=_⠀_DOCTOR_⠀_&color=A81E1E&style=flat" alt="lele" /> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437399_pixian_ai.png" width="30" alt="doctor">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437398_pixian_ai.png" width="30" alt="doctor"> <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=_⠀_WIP_⠀_&color=A81E1E&style=flat" alt="lele" /> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437399_pixian_ai.png" width="30" alt="doctor">
 
 <br>
 <br>
@@ -14,6 +14,10 @@
     <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
       <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437767_pixian_ai.png" width="98%" height="550" alt="image">  
 <td width="50%" valign="top" align="center" style="border: none;"> 
+
+ </td>
+  </tr>
+</table>
 
 <br>
 <br>
