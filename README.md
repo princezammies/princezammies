@@ -9,28 +9,11 @@
 <br>
 
 <div align="center">
-
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437391_pixian_ai.png" width="200">
-
-
-<br>
-<br>
-
-[𝗔𝗟𝗧](https://github.com/freehuggies)
-
-<br>
-<br>
-
-${\color{#A81E1E}\textsf{` surgery time! ㅤ}}$
-
-${\color{#A81E1E}\textsf{and get the 𝐎𝐑𝐆𝐀𝐍𝐒 out.ㅤ}}$
-
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437403_pixian_ai.png" width="90">
-
-<br>
-<br>
-
-[𝗖𝗥𝗘𝗗𝗜𝗧](https://pin.it/3jKA9H6Ah)
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
+  <tr>
+    <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
+      <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437767_pixian_ai.png" width="98%" height="550" alt="image">  
+<td width="50%" valign="top" align="center" style="border: none;"> 
 
 <br>
 <br>
