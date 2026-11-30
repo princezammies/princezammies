@@ -1,9 +1,5 @@
 <div align="center">
-<img src="https://sanimgcdn.com/u/be07eda5f0ad2c23f977882962c23017.png" width="100">
-
 <img src="https://sanimgcdn.com/u/d85dbc147375ed6e4a5919746fc125b8.png" width="200" height="~" alt="STAGE I">
-
-<img src="https://sanimgcdn.com/u/aeb07b476a915d34f7d876fbd69f2c1a.png" width="100">
 
 <div align="center">
 <table>
