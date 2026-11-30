@@ -5,6 +5,7 @@
 
 <img src="https://sanimgcdn.com/u/aeb07b476a915d34f7d876fbd69f2c1a.png" width="100">
 
+<div align="center">
 <table>
 <br>
     <tr>
