@@ -8,12 +8,10 @@
 <br>
 <br>
 
-<div align="center">
-  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
-  <tr>
-    <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
-      <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437767_pixian_ai.png" width="98%" height="350" alt="image">  
-<td width="50%" valign="top" align="center" style="border: none;"> 
+ㅤ<table border="0" align="center" style="margin-bottom 20" style="margin-right 2">
+    <tr align="left"></tr>
+      <th>
+            <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="50" height="~" alt="STAGE I">
 
 $${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$
 <br>
@@ -22,13 +20,11 @@ $${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 
 <br>
 
 $${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$
-
-<div align="center">
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000438048_pixian_ai.png" width="100">
-
- </td>
-  </tr>
-</table>
+        ㅤ<br>
+      </th>
+    </table>
+<span style="clear: both" />
+     </br>
 
 <br>
 <br>
