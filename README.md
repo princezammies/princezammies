@@ -3,7 +3,7 @@
 <br>
 <br>
 
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom"> ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fwixiipup%2Fwixiipup&label=%3E.%3C&labelColor=%23f2d3e7&countColor=%23f3f9f5&style=flat-square&labelStyle=none) <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom"> <div align="center"><a href="https://hits.sh/github.com/CATAL0G/hits/"><img alt="Hits" src="https://hits.sh/github.com/CATAL0G/hits.svg?label=(%E3%83%BD%C2%B0%E2%96%A1%C2%B0%EF%BC%89&extraCount=2122&color=F8EEA6&labelColor=FDAD4B"/></a> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom">
 
 <br>
 <br>
