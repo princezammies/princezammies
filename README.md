@@ -6,8 +6,9 @@
 <br>
 <br>
 
-<img src="https://sanimgcdn.com/u/d85dbc147375ed6e4a5919746fc125b8.png" width="100" height="~" alt="STAGE I">
+<img src="https://sanimgcdn.com/u/d85dbc147375ed6e4a5919746fc125b8.png" width="200" height="~" alt="STAGE I">
 
+<br>
 <br>
 
 <div align="center">
