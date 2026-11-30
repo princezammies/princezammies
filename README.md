@@ -3,7 +3,7 @@
 <br>
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=_⠀_WIP_⠀_&color=A81E1E&style=flat" alt="lele" /> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="doctor">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="doctor"> <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=_⠀_WIP_⠀_&color=A81E1E&style=flat" alt="lele" /> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="doctor">
 
 <br>
 <br>
