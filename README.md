@@ -3,7 +3,7 @@
 <br>
 <br>
 
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="doctor"> <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=_⠀_WIP_⠀_&color=A81E1E&style=flat" alt="lele" /> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="doctor">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom"> <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=_⠀_WIP_⠀_&color=A81E1E&style=flat" alt="lele" /> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom">
 
 <br>
 <br>
@@ -19,7 +19,7 @@ $${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 
 $${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$
 <br>
 
-$${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$
+$${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$ <img src="https://sanimgcdn.com/u/085e5580a79fb74694bae95e0cdffeb4.png" width="60" alt="pom">
 
 <br>
 <br>
