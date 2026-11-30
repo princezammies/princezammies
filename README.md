@@ -6,7 +6,7 @@
 <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=_⠀_WIP_⠀_&color=A81E1E&style=flat" alt="lele" /> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="doctor">
 
 <div align="center">
-<img src="https://sanimgcdn.com/u/eae1822e8bb54ad8b1f092984c17f79a.png" width="200">
+<img align="left" src="https://sanimgcdn.com/u/eae1822e8bb54ad8b1f092984c17f79a.png" width="200">
 
 ㅤ<table border="0" align="center" style="margin-bottom 20" style="margin-right 2">
     <tr align="left"></tr>
