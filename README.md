@@ -13,13 +13,13 @@
 
 <img src="https://file.garden/awJlyxKUoAW8oPo1/1000438048_pixian_ai.png" width="100" height="~" alt="STAGE I">
 
-$${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$
+$${\color{#F8EEA6}{\textsf heya ... basic dnis, heavy cudcomf}}$$
 <br>
 
-$${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$
+$${\color{#FDAD4B}{\textsf semi ... anti　active}}$$
 <br>
 
-$${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$ <img src="https://sanimgcdn.com/u/085e5580a79fb74694bae95e0cdffeb4.png" width="60" alt="pom">
+$${\color{#F8FCE4}{\textsf busy ... afk always w2i slow resp}}$$ <img src="https://sanimgcdn.com/u/085e5580a79fb74694bae95e0cdffeb4.png" width="60" alt="pom">
 
 <div align="center">
 <img src="https://sanimgcdn.com/u/353473a41a5410540c20aa7b493beab0.png" width="300">
