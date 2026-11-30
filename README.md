@@ -15,6 +15,18 @@
       <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437767_pixian_ai.png" width="98%" height="350" alt="image">  
 <td width="50%" valign="top" align="center" style="border: none;"> 
 
+$${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$
+<br>
+
+$${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$
+<br>
+
+$${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$
+<br>
+
+<div align="center">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000438048_pixian_ai.png" width="100">
+
  </td>
   </tr>
 </table>
