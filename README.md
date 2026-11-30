@@ -24,6 +24,9 @@ $${\color{#F8FCE4}{\textsf busy ... afk always w2i slow resp}}$$ <img src="https
 <div align="center">
 <img src="https://sanimgcdn.com/u/353473a41a5410540c20aa7b493beab0.png" width="300">
 
+<br>
+<br>
+
 <div align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=314mj376ifw4w4bqblq5xaczf7uu&cover_image=true&theme=novatorem&show_offline=false&background_color=7f7178&interchange=false&profanity=false&hide_remaster=false&bar_color=cddbcc&bar_color_cover=true">
