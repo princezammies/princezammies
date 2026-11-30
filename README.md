@@ -21,11 +21,8 @@ $${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 
 
 $${\color{#7d7d7d}{\textsf hellow,　we　are　the　video　home　system ... 　we　use}}$$ <img src="https://sanimgcdn.com/u/085e5580a79fb74694bae95e0cdffeb4.png" width="60" alt="pom">
 
-<br>
-<br>
-
 <div align="center">
-<img src="https://sanimgcdn.com/u/353473a41a5410540c20aa7b493beab0.png" width="100">
+<img src="https://sanimgcdn.com/u/353473a41a5410540c20aa7b493beab0.png" width="300">
 
 <div align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
