@@ -26,7 +26,7 @@ $${\color{#F8FCE4}{\textsf busy ... afk always w2i slow resp}}$$ <img src="https
 
 <br>
 
-<a href="https://github.com/freehuggies"><img src="https://sanimgcdn.com/u/d9e0b6a68208fd46b297b3a22fad42e0.png" alt="image" width="50" height="100%"/></a>  ⠀ ⠀⠀<a href="https://discord.com/chiikawaop"><img src="https://sanimgcdn.com/u/6e9b5a412ddd199470dca9b7d864af8f.png" alt="image" width="50" height="100%" /></a>  ⠀ ⠀⠀<a href="https://pombuns.straw.page/"><img src="https://sanimgcdn.com/u/8283609a845cd55c94f4790af5ce0fef.png" alt="image" width="50" height="100%" /></a> <br> 
+<a href="https://github.com/freehuggies"><img src="https://sanimgcdn.com/u/d9e0b6a68208fd46b297b3a22fad42e0.png" alt="image" width="100" height="100%"/></a>  ⠀ ⠀⠀<a href="https://discord.com/chiikawaop"><img src="https://sanimgcdn.com/u/6e9b5a412ddd199470dca9b7d864af8f.png" alt="image" width="100" height="100%" /></a>  ⠀ ⠀⠀<a href="https://pombuns.straw.page/"><img src="https://sanimgcdn.com/u/8283609a845cd55c94f4790af5ce0fef.png" alt="image" width="100" height="100%" /></a> <br> 
 
 <br>
 <br>
