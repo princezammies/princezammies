@@ -3,7 +3,7 @@
 <br>
 <br>
 
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom"> <img src="https://hits.sh/github.com/CATAL0G/hits.svg?label=pompompurin&extraCount=12240&style=for-the-badge&color=F8EEA6&labelColor=F8FCE4"> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom"> <img src="https://hits.sh/github.com/CATAL0G/hits.svg?label=pompompurin&extraCount=12240&style=for-the-badge&color=FDAD4B&labelColor=F8FCE4"> <img src="https://file.garden/awJlyxKUoAW8oPo1/1000437778_pixian_ai.png" width="30" alt="pom">
 
 <br>
 <br>
