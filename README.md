@@ -1,7 +1,5 @@
 <div align="center">
-<img src="https://sanimgcdn.com/u/26125792107f38ee9e8c0293c8acefd5.png" width="250" height="90">
-
-<img src="https://sanimgcdn.com/u/438e729391301a69b2dc269a73b53128.png" width="300">
+<img src="https://sanimgcdn.com/u/72680fac5f5161919cba91df6d74a869.png" width="300">
 
 <div align="center">
 <table>
