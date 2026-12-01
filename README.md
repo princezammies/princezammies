@@ -21,3 +21,14 @@ ${\textsf{\color{#E9E6D5} 𝗖𝗹𝗶𝗰𝗸}}$ ㅤ ${\textsf{\color{#9F318A} 
 
 <div align="center">
 <img src="https://sanimgcdn.com/u/517ceee3351b94de1287c1cc90d340ae.png" width="200">
+
+<br>
+
+  <table>
+    <tr>      
+      <td>
+        <div align="center">
+<img src="https://sanimgcdn.com/u/29fc21fa78d1867fd24b7ce4a67bcfd1.png" width="300">
+
+${\textsf{\color{#E9E6D5} insert}}$ ㅤ ${\textsf{\color{#9F318A} info}}$ ㅤ ${\textsf{\color{#ECC789} insert}}$ ㅤ ${\textsf{\color{#E9E6D5} info}}$ ㅤ ${\textsf{\color{#9F318A} insert}}$ ${\textsf{\color{#ECC789} info}}$ 
+</table>
