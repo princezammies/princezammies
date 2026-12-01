@@ -10,5 +10,5 @@
 <br>
 <br>
 
-$\color{#A89293}\text{ gettin}$ $\color{#83677a}\text{ too much}$ $\color{#ADC9B9}\text{ problems}$ $\color{#83677a}\text{to cause}$ $\color{#A89293}\text{ destruction!}$
+
 </table>
