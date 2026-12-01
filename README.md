@@ -6,7 +6,7 @@
     <tr>      
       <td>
         <div align="center">
-<img align="center" width="300px" salt="image" src="https://sanimgcdn.com/u/adcd267569ce2637c4509d60dd35784d.png"></td>
+<img align="center" width="300px" salt="image" src="https://sanimgcdn.com/u/adcd267569ce2637c4509d60dd35784d.png">
 
 $\color{#A89293}\text{ gettin}$ $\color{#83677a}\text{ too much}$ $\color{#ADC9B9}\text{ problems}$ $\color{#83677a}\text{to cause}$ $\color{#A89293}\text{ destruction!}$
 </table>
