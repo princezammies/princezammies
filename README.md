@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Elsie&letterSpacing=Normal&pause=1500&color=000000&center=true&multiline=true&width=355&height=70&lines=scractches+butt%3F" alt="Typing SVG" /></a>
+<a href="https://hits.sh/github.com/CATAL0G/"><img alt="Hits" src="https://hits.sh/github.com/CATAL0G.svg?style=flat-square&label=%E2%98%AF%EF%B8%8E%E3%85%A4scratches%20butt%E3%85%A4.&color=000000&labelColor=000000"/></a>
 
 <img src="https://sanimgcdn.com/u/72680fac5f5161919cba91df6d74a869.png" width="300">
 
