@@ -7,7 +7,7 @@
     <tr>
       <td>
         <br>
-       　<img src="https://sanimgcdn.com/u/cca417065f29f7525e56bd55dd5d7afc.png" width="30" alt="pom"> ${\textsf{\color{#E9E6D5} wip}}$ ㅤ ${\textsf{\color{#9F318A} wip}}$ ㅤ ${\textsf{\color{#ECC789} wip}}$ ㅤ ${\textsf{\color{#E9E6D5} wip}}$ ㅤ ${\textsf{\color{#9F318A} wip}}$ ${\textsf{\color{#ECC789} wip}}$ ㅤ <br>
+       　<img src="https://sanimgcdn.com/u/cca417065f29f7525e56bd55dd5d7afc.png" width="30" alt="pom"> ${\textsf{\color{#FFFFFF} wip}}$ ㅤ ${\textsf{\color{#000000} wip}}$ ㅤ ${\textsf{\color{#A7A7A7} wip}}$ ㅤ ${\textsf{\color{#FFFFFF} wip}}$ ㅤ ${\textsf{\color{#000000} wip}}$ ${\textsf{\color{#A7A7A7} wip}}$ ㅤ <br>
       </td>
     </tr>
   </table>
