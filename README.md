@@ -20,5 +20,5 @@
     <tr>      
       <td>
         <div align="right">
-ㅤㅤㅤㅤㅤㅤ $${\color{#A662A5}if u want}$$ $${\color{#EE778C}to c+h}$$ ㅤ $${\color{#A70C08}with me}$$ ㅤ $${\color{#E48B08}, please don't}$$ $${\color{#E4D0C7}it}$$ $${\color{#4E4258}unless ur my oomfs.}$$ </br>
+𝗂𝖿 𝗒𝗈𝗎 𝗐𝖺𝗇𝗍 𝗍𝗈 𝖼+𝗁 𝗐 𝗆𝖾, 𝗉𝗅𝖾𝖺𝗌𝖾 𝖽𝗈𝗇𝗍 .. 𝗎𝗇𝗅𝖾𝗌𝗌 𝗎𝗋 𝗈𝗇𝖾 𝗈𝖿 𝗆𝗒 𝗈𝗈𝗆𝖿 𝗈𝗋 𝗌𝗈𝗆𝖾𝗈𝗇𝖾 𝗂 𝗄𝗇𝗈𝗐.
 </table>
