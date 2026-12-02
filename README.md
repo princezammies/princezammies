@@ -20,9 +20,8 @@
 <br>
 
 <div align="center">
-<img src="https://sanimgcdn.com/u/d638c24a89f17c4e54894c23a4883fb8.gif" width="200">
+<img src="https://sanimgcdn.com/u/d638c24a89f17c4e54894c23a4883fb8.gif" width="300" height="100">
 
-<br>
 <br>
 
 <img align="right" src="https://sanimgcdn.com/u/a6ff34c24f28aa7092075e91b49efdb2.png" width="250" height="auto" /><br>
