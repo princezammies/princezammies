@@ -15,4 +15,5 @@
 
 ㅤㅤㅤㅤㅤㅤ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ ㅤ $${\color{#E48B08}wip}$$ $${\color{#E4D0C7}wip}$$ $${\color{#4E4258}wip}$$ </br> <img src="https://sanimgcdn.com/u/db52144f4f46f9090f008dc9b5b80e89.png" width="60" alt="buns">
 
-
+<div align="center">
+<img src="https://sanimgcdn.com/u/d638c24a89f17c4e54894c23a4883fb8.gif" width="300" height="100">
