@@ -13,14 +13,12 @@
 
 <br>
 
-<img src="https://sanimgcdn.com/u/e51de45c141ef2b51204b4a7a1177fb3.jpg" width="100">
-<br>
-
   <table>
     <tr>      
       <td>
         <div align="center">
-𝗂𝖿 𝗒𝗈𝗎 𝗐𝖺𝗇𝗍 𝗍𝗈 𝖼+𝗁 𝗐 𝗆𝖾, 
- ㅤㅤㅤㅤㅤㅤㅤㅤㅤ<br> 𝗉𝗅𝖾𝖺𝗌𝖾 𝖽𝗈𝗇𝗍 .. 
-ㅤㅤ𝗎𝗇𝗅𝖾𝗌𝗌 𝗎𝗋 𝗈𝗇𝖾 𝗈𝖿 𝗆𝗒 𝗈𝗈𝗆𝖿 𝗈𝗋 𝗌𝗈𝗆𝖾𝗈𝗇𝖾 𝗂 𝗄𝗇𝗈𝗐. <br>
+<img src="https://sanimgcdn.com/u/e51de45c141ef2b51204b4a7a1177fb3.jpg" width="100">
+<br>
+
+
 </table>
