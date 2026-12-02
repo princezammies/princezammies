@@ -35,7 +35,7 @@
 
     </td>
     <td align="right" valign="middle">
-      <img src="https://sanimgcdn.com/u/db52144f4f46f9090f008dc9b5b80e89.png" width="300" height="auto" />
+      <img src="https://sanimgcdn.com/u/db52144f4f46f9090f008dc9b5b80e89.png" width="300" height="auto"/>
     </td>
   </tr>
 </table>
