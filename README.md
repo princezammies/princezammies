@@ -20,7 +20,7 @@
 <br>
 
 <div align="center">
-<img src="https://sanimgcdn.com/u/f0c6f0ab1b307b8f06fb8704c1bfc794.png" width="200">
+<img src="https://sanimgcdn.com/u/d638c24a89f17c4e54894c23a4883fb8.gif" width="200">
 
 <br>
 <br>
