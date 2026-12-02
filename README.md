@@ -22,5 +22,6 @@
 <img src="https://sanimgcdn.com/u/e51de45c141ef2b51204b4a7a1177fb3.jpg" width="100">
 <br>
 
+basic dnis & -15 iwec
 
 </table>
