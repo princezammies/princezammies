@@ -18,6 +18,10 @@
 </table>
 
 <br>
+
+<div align="center">
+<img src="https://sanimgcdn.com/u/f0c6f0ab1b307b8f06fb8704c1bfc794.png" width="200" height="90">
+
 <br>
 
 <table align="center" border="0" cellspacing="0" cellpadding="0">
