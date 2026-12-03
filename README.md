@@ -9,8 +9,15 @@
     <td align="left" valign="middle">
       <img src="https://file.garden/aw08Xdm52apO31hN/image-03ce-gradientmap.pro.png" width="300" height="auto" />
     </td>
-
-ㅤㅤㅤㅤㅤㅤ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ ㅤ $${\color{#E48B08}wip}$$ $${\color{#E4D0C7}wip}$$ $${\color{#4E4258}wip}$$ </br>
+<div align="center">
+      𝐣𝐞𝐬𝐬  ₒᵤ  𝐩𝐨𝐦𝐛𝐮𝐧𝐬  ◄  ₆ₜₑₑₙ 、iwecuparty<br>
+      𝖺𝗇𝗒 𝖿𝖺𝗇𝖽𝗈𝗆 𝗂𝗇𝗍  ⊹  𝖻𝖺𝗌𝗂𝖼 𝖽𝗇𝗂s<br>
+        <br>
+        <a hre="https://httpspombunsstrawpage.straw.page" target="_blank">𝙨𝙞𝙜𝙣 𝙢𝙮 𝙨𝙩𝙧𝙖𝙬!</a>
+        <br>
+        <br>
+      <td align="left" valign="middle">
+      <img src="https://file.garden/aw08Xdm52apO31hN/image-2cac-gradientmap.pro.png" width="300" height="auto" />
     </td>
   </tr>
 </table>
