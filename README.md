@@ -2,7 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&color=000000&label=&style=flat)<br>
 
-<img src="https://file.garden/aw08Xdm52apO31hN/1000439984_pixian_ai.png" width="150">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000439984_pixian_ai.png" width="90">
 <br>
 
 [deco my tree~](https://decomytree.net/t/zD32Yh)
