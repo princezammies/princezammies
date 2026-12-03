@@ -38,7 +38,7 @@ $\text{\color{#EFC566}⊹˙ \color{#FD584F}•̯́ \color{#4F285B}𝗹𝗶𝗻�
 <table>
   <tr>
     <td>
-<img align="right" src="https://file.garden/aw08Xdm52apO31hN/1000439961_pixian_ai.png" width="250" height="50" />
+<img align="right" src="https://file.garden/aw08Xdm52apO31hN/1000439961_pixian_ai.png" width="250" height="10" />
 
 <div align="center">
 ㅤㅤㅤㅤㅤㅤ<br>
