@@ -14,11 +14,11 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ �
 <table align="center" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="left" valign="middle">
-      <img src="https://file.garden/aw08Xdm52apO31hN/image-03ce-gradientmap.pro.png" width="300" height="auto" />
+      <img src="https://file.garden/aw08Xdm52apO31hN/image-03ce-gradientmap.pro.png" width="250" height="auto" />
     </td>
         <br>
       <td align="left" valign="middle">
-      <img src="https://file.garden/aw08Xdm52apO31hN/image-2cac-gradientmap.pro.png" width="300" height="auto" />
+      <img src="https://file.garden/aw08Xdm52apO31hN/image-2cac-gradientmap.pro.png" width="250" height="auto" />
     </td>
   </tr>
 </table>
@@ -29,7 +29,7 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ �
 <table>
   <tr>
     <td>
-<img src="https://file.garden/aw08Xdm52apO31hN/1000439967_pixian_ai.png" width="250" height="auto" />
+<img src="https://file.garden/aw08Xdm52apO31hN/1000439967_pixian_ai.png" width="300" height="auto" />
 </td>
     <td>
 
