@@ -24,6 +24,7 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ã…¤ $${\color{#A70C08}wip}$$ ã
 </table>
 
 <br>
+<br>
 
 <table>
   <tr>
