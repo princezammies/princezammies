@@ -32,3 +32,19 @@ $${\color{#EFC566}wip}$$ $${\color{#FD584F}wip}$$ ㅤ $${\color{#4F285B}wip}$$ �
 $\text{\color{#EFC566}⊹˙ \color{#FD584F}•̯́ \color{#4F285B}𝗹𝗶𝗻𝗸𝘀\color{#17195E} ˵꒱\color{#F5995D}ა }$
 
 ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261203162839.png" alt="Alt text" width="100">](https://httpspombunsstrawpage.straw.page)ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261203162848.png" alt="Alt text" width="100">](https://chiikawaop.atabook.org)ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261203162900.png" alt="Alt text" width="100">](https://decomytree.net/t/zD32Yh)
+
+<br>
+
+<table>
+  <tr>
+    <td>
+<img align="right" src="https://file.garden/aw08Xdm52apO31hN/1000439961_pixian_ai.png" width="250" height="auto" />
+
+<div align="center">
+ㅤㅤㅤㅤㅤㅤ<br>
+$${\color{#EFC566}wip}$$ $${\color{#FD584F}wip}$$ ㅤ $${\color{#4F285B}wip}$$ ㅤ $${\color{#17195E}wip}$$ $${\color{#F5995D}wip}$$ $${\color{#EFC566}wip}$$ </br>
+    </td>
+  </tr>
+</table>
+
+<br>
