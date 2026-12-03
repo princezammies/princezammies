@@ -25,3 +25,8 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ �
     </td>
   </tr>
 </table>
+
+<br>
+<br>
+
+ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/image-78fe-gradientmap.pro.png" alt="Alt text" width="100">](https://httpspombunsstrawpage.straw.page) [<img src="https://file.garden/aw08Xdm52apO31hN/image-fdf4-gradientmap.pro.png" alt="Alt text" width="100">](https://chiikawaop.atabook.org) [<img src="https://file.garden/aw08Xdm52apO31hN/image-bbcb-gradientmap.pro.png" alt="Alt text" width="100">](https://decomytree.net/t/zD32Yh)
