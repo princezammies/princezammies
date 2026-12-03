@@ -29,4 +29,6 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ �
 <br>
 <br>
 
+$\text{\color{#DCDBF9}⊹˙ \color{#A7CCE9}•̯́ \color{#96A6DF}𝗹𝗶𝗻𝗸𝘀\color{#8E87B8} ˵꒱\color{#3F3B5D}ა }$
+
 ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261203162839.png" alt="Alt text" width="100">](https://httpspombunsstrawpage.straw.page)ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261203162848.png" alt="Alt text" width="100">](https://chiikawaop.atabook.org)ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261203162900.png" alt="Alt text" width="100">](https://decomytree.net/t/zD32Yh)
