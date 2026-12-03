@@ -22,3 +22,13 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ �
     </td>
   </tr>
 </table>
+
+<table align="center" border="0" cellspacing="0" cellpadding="0">
+<td align="left" valign="middle">
+      <img src="https://file.garden/aw08Xdm52apO31hN/1000439967_pixian_ai.png" width="200" height="auto" />
+ㅤㅤㅤ</td>
+ㅤㅤㅤㅤㅤㅤ<br>
+$${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ ㅤ $${\color{#E48B08}wip}$$ $${\color{#E4D0C7}wip}$$ $${\color{#4E4258}wip}$$ </br>
+    </td>
+  </tr>
+</table>
