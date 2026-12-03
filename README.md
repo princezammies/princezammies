@@ -28,7 +28,6 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ã…¤ $${\color{#A70C08}wip}$$ ã
 <table>
   <tr>
     <td>
-<table align="center" border="0" cellspacing="0" cellpadding="0">
 <td align="left" valign="middle">
       <img src="https://file.garden/aw08Xdm52apO31hN/1000439967_pixian_ai.png" width="200" height="auto" />
 </td>
