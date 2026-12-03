@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/image-6297-gradientmap.pro.png" width="350" height="100">
+<img src="https://file.garden/aw08Xdm52apO31hN/image-6297-gradientmap.pro.png" width="450" height="100">
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&color=000000&label=&style=flat)
 
