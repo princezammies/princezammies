@@ -4,6 +4,7 @@
 
 <br>
 
+</table>
 <table align="center" cellpadding="3" cellspacing="3">
 <tr>
 
