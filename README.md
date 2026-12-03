@@ -2,7 +2,7 @@
 
 <img src="https://file.garden/aw08Xdm52apO31hN/image-6297-gradientmap.pro.png" width="450" height="95">
 
-![](https://komarev.com/ghpvc/?username=CATAL0G&color=000000&label=&style=flat)
+![](https://komarev.com/ghpvc/?username=CATAL0G&color=17195E&label=&style=flat)
 
 $${\color{#EFC566}ㅤ༒}$$ $${\color{#FD584F}♔ㅤ}$$
 
