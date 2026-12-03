@@ -20,11 +20,7 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ã…¤ $${\color{#A70C08}wip}$$ ã
   </tr>
 </table>
 
-<br>
-
-<img align="right" src="https://file.garden/aw08Xdm52apO31hN/1000439960_pixian_ai.png" width="200" height="90">
-
-<br>
+<img align="right" src="https://file.garden/aw08Xdm52apO31hN/1000439960_pixian_ai.png" width="260" height="100">
 
 <table>
   <tr>
