@@ -29,7 +29,7 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ �
 <table>
   <tr>
     <td>
-<img src="https://file.garden/aw08Xdm52apO31hN/1000439967_pixian_ai.png" width="300" height="auto" />
+<img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000439967_pixian_ai.png" width="250" height="auto" />
 
 <div align="center">
 ㅤㅤㅤㅤㅤㅤ<br>
