@@ -4,7 +4,7 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&color=000000&label=&style=flat)
 
-$${\color{#A662A5}༒ㅤ}$$ $${\color{#EE778C}♔ㅤ}$$
+$${\color{#A662A5}ㅤ༒}$$ $${\color{#EE778C}♔ㅤ}$$
 
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000440016_pixian_ai.png" width="300" height="auto" />
 
