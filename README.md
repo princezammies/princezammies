@@ -4,8 +4,6 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&color=000000&label=&style=flat)
 
-<br>
-
 $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$
 
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000440016_pixian_ai.png" width="300" height="auto" />
