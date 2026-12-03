@@ -6,7 +6,7 @@
 
 $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$
 
-<img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-03ce-gradientmap.pro.png" width="200" height="auto" />
+<img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000440016_pixian_ai.png" width="300" height="auto" />
 
 ㅤㅤㅤㅤㅤㅤ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ ㅤ $${\color{#E48B08}wip}$$ $${\color{#E4D0C7}wip}$$ $${\color{#4E4258}wip}$$ </br>
 
