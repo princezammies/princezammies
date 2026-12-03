@@ -19,6 +19,6 @@
 
 <img src="https://file.garden/aw08Xdm52apO31hN/image-2cac-gradientmap.pro.png" width="250">
 
-</tr>
+<tr>
 
 test
