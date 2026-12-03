@@ -9,7 +9,6 @@
     <td align="left" valign="middle">
       <img src="https://file.garden/aw08Xdm52apO31hN/image-03ce-gradientmap.pro.png" width="300" height="auto" />
     </td>
-<div align="center">
       𝐣𝐞𝐬𝐬  ₒᵤ  𝐩𝐨𝐦𝐛𝐮𝐧𝐬  ◄  ₆ₜₑₑₙ 、iwecuparty<br>
       𝖺𝗇𝗒 𝖿𝖺𝗇𝖽𝗈𝗆 𝗂𝗇𝗍  ⊹  𝖻𝖺𝗌𝗂𝖼 𝖽𝗇𝗂s<br>
         <br>
