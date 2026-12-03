@@ -31,6 +31,8 @@ $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ �
 <img src="https://file.garden/aw08Xdm52apO31hN/1000439967_pixian_ai.png" width="250" height="auto" />
 </td>
     <td>
+
+<div align="center">
 ㅤㅤㅤㅤㅤㅤ<br>
 $${\color{#A662A5}wip}$$ $${\color{#EE778C}wip}$$ ㅤ $${\color{#A70C08}wip}$$ ㅤ $${\color{#E48B08}wip}$$ $${\color{#E4D0C7}wip}$$ $${\color{#4E4258}wip}$$ </br>
     </td>
