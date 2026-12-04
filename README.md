@@ -26,10 +26,15 @@ $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for
       <img src="https://file.garden/aw08Xdm52apO31hN/image-5b71-gradientmap.pro.png" width="50%" alt="image">  
 <td width="50%" valign="top" align="center" style="border: none;"> 
 
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/image-828e-gradientmap.pro.png" width="300" height="90">
+
 <img src="https://file.garden/aw08Xdm52apO31hN/image-e938-gradientmap.pro.png" width="150">
 <br>
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
+
+<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul314_20261204194758.png" width="300" height="90">
  </td>
   </tr>
 </table>
