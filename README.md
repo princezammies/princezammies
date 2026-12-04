@@ -53,3 +53,12 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
  <a href="https://github.com/f1refist">big fans of ace</a>ㅤㅤ<a href="https://github.com/xaoxly">hi xao-chan</a>ㅤㅤ<a href="https://github.com/c-p3usion">hi clydi</a>
  <a href="https://github.com/chalazias">hi chal</a>ㅤㅤ<a href="https://github.com/denguemon">HI JACKIEE</a>ㅤㅤ<a href="https://github.com/wumble">feet licker</a>
 </details>
+
+<br>
+
+<details>
+<summary>$\color{#293128}{\textsf{pony \color{#E23009}towns \color{#005c9e} awards\color{#0A2824}::ㅤ}}$</summary>
+<br>
+
+[pt-stars](https://github.com/pt-stars)ㅤ[pt-fashion](https://github.com/pt-fashion)ㅤ[pt-relationships](https://github.com/pt-relationships)ㅤ[ponytownyumeshippers](https://github.com/ponytownyumeshippers)ㅤ[pt-heavyfictkin](https://github.com/pt-heavyfictkin)ㅤ[ponytowns-rewards](https://github.com/Ponytowns-rewards)
+</details>
