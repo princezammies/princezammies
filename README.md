@@ -50,5 +50,6 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <details>
 <summary>$\color{#293128}{\textsf{oomf \color{#E23009}or \color{#005c9e} family\color{#0A2824}listㅤ}}$</summary>
  <a href="https://github.com/transadori">hi papa</a>ㅤㅤ<a href="https://github.com/toewrestlergod3000">fatty</a>ㅤㅤ<a href="https://github.com/cme-o">hi cam</a>
-   <a href="https://github.com/f1refist">big fans of ace</a>   <a href="https://github.com/xaoxly">hi xao-chan</a>   <a href="https://github.com/c-p3usion">hi clydi~</a>     <a href"https://github.com/chalazias">hi chal</a>       <a href="https://github.com/denguemon">HI JACKET</a>     <a href="https://github.com/wumble">feet toe licker</a>     <a href="https://github.com/deepaffection">hi shig</a> </br>
+ <a href="https://github.com/f1refist">big fans of ace</a>ㅤㅤ<a href="https://github.com/xaoxly">hi xao-chan</a>ㅤㅤ<a href="https://github.com/c-p3usion">hi clydi</a>
+ <a href="https://github.com/chalazias">hi chal</a>ㅤㅤ<a href="https://github.com/denguemon">HI JACKIEE</a>ㅤㅤ<a href="https://github.com/wumble">feet licker</a>
 </details>
