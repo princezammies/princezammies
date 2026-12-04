@@ -61,4 +61,5 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <br>
 
 [pt-stars](https://github.com/pt-stars)ㅤ[pt-fashion](https://github.com/pt-fashion)ㅤ[pt-relationships](https://github.com/pt-relationships)ㅤ[ponytownyumeshippers](https://github.com/ponytownyumeshippers)ㅤ[pt-heavyfictkin](https://github.com/pt-heavyfictkin)ㅤ[ponytowns-rewards](https://github.com/Ponytowns-rewards)
+[pt-everypony](https://github.com/pt-everypony)ㅤ[marvelous-pt](https://github.com/marvelous-pt)ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST)
 </details>
