@@ -1,5 +1,13 @@
 <div align="center">
 
+<img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-f120-gradientmap.pro.png " width="250">
+
+<div align="center">
+
+$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
+
+$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
+
 ![](https://komarev.com/ghpvc/?username=CATAL0G&color=17195E&label=&style=flat)
 
 [ata](https://chiikawaop.atabook.org)
