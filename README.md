@@ -23,7 +23,7 @@ $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for
   <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
   <tr>
     <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
-      <img src="https://file.garden/aw08Xdm52apO31hN/image-5b71-gradientmap.pro.png" width="98%" height="200" alt="image">  
+      <img src="https://file.garden/aw08Xdm52apO31hN/image-5b71-gradientmap.pro.png" width="100%" alt="image">  
 <td width="50%" valign="top" align="center" style="border: none;"> 
 
 <img src="https://file.garden/aw08Xdm52apO31hN/image-e938-gradientmap.pro.png" width="150">
