@@ -16,3 +16,17 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
 
 [Atabook](https://chiikawaop.atabook.org)ㅤ<img src="https://file.garden/aw08Xdm52apO31hN/image-ad40-gradientmap.pro.png" width="30" alt="wolf">ㅤ[Strawpage](https://httpspombunsstrawpage.straw.page)
+
+<br>
+<br>
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
+  <tr>
+    <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
+      <img src="https://file.garden/aw08Xdm52apO31hN/image-5b71-gradientmap.pro.png" width="98%" height="550" alt="image">  
+<td width="50%" valign="top" align="center" style="border: none;"> 
+
+<img src="https://file.garden/aw08Xdm52apO31hN/image-e938-gradientmap.pro.png" width="150">
+ </td>
+  </tr>
+</table>
