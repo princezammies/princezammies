@@ -48,3 +48,17 @@ $${\color{#EFC566}wip}$$ $${\color{#FD584F}wip}$$ ㅤ $${\color{#4F285B}wip}$$ �
 </table>
 
 <br>
+<br>
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
+  <tr>
+    <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
+      <img src="https://file.garden/aw08Xdm52apO31hN/image-1207-gradientmap.pro.png" width="98%" height="550" alt="image">  
+<td width="50%" valign="top" align="center" style="border: none;"> 
+
+$${\color{#EFC566}wip}$$ $${\color{#FD584F}wip}$$ ㅤ $${\color{#4F285B}wip}$$ ㅤ $${\color{#17195E}wip}$$ $${\color{#F5995D}wip}$$ $${\color{#EFC566}wip}$$ </br>
+
+$${\color{#EFC566}wip}$$ $${\color{#FD584F}wip}$$ ㅤ $${\color{#4F285B}wip}$$ ㅤ $${\color{#17195E}wip}$$ $${\color{#F5995D}wip}$$ $${\color{#EFC566}wip}$$ </br>
+ </td>
+  </tr>
+</table>
