@@ -12,4 +12,6 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&color=17195E&label=&style=flat)
 
+<img src="https://file.garden/aw08Xdm52apO31hN/image-e05d-gradientmap.pro.png" width="100">
+
 [ata](https://chiikawaop.atabook.org)
