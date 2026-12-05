@@ -89,6 +89,8 @@ $${\color{#E23009}@CATAL0G} \space {\color{#293128}and} \space {\color{#0A2824}@
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110341.png" width="100">
 <br>
 
+$${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
+
 [<img src="https://file.garden/aw08Xdm52apO31hN/1000441263_pixian_ai.png" alt="Alt text" width="90">](https://httpspombunsstrawpage.straw.page) ㅤㅤㅤㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/1000441262_pixian_ai.png" alt="Alt text" width="90">](https://chiikawaop.atabook.org)
 
 <div align="center">
