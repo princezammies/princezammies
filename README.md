@@ -74,5 +74,11 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 $${\color{#E23009}@CATAL0G} \space {\color{#293128}and} \space {\color{#0A2824}@URAHARA-KI} \space {\color{#071919}is my} \space {\color{#F13006}old user.}$$
 </details>
 
+<br>
+
+<div align="center">
+
+<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110341.png" width="100">
+
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000441357_pixian_ai.png" width="350" height="auto">
