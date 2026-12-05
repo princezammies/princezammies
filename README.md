@@ -64,8 +64,8 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250" height="90">
 
 <details>
-<summary>$\color{#293128}{\textsf{pony \color{#E23009}towns \color{#005c9e} awards\color{#0A2824}::ㅤ}}$</summary>
-<br> <img align="right" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="100" alt="ribbit">
+<img align="right" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="100" alt="ribbit"> <summary>$\color{#293128}{\textsf{pony \color{#E23009}towns \color{#005c9e} awards\color{#0A2824}::ㅤ}}$</summary>
+<br>
 
 [pt-stars](https://github.com/pt-stars)ㅤ[pt-fashion](https://github.com/pt-fashion)ㅤ[pt-relationships](https://github.com/pt-relationships)ㅤ[ponytownyumeshippers](https://github.com/ponytownyumeshippers)ㅤ[pt-heavyfictkin](https://github.com/pt-heavyfictkin)ㅤ[ponytowns-rewards](https://github.com/Ponytowns-rewards)
 [pt-everypony](https://github.com/pt-everypony)ㅤ[marvelous-pt](https://github.com/marvelous-pt)ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST)
