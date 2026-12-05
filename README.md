@@ -53,7 +53,7 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250" height="90">
 
-<img align="left" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112603.png" width="100" alt="ribbit"> <details>
+<img align="left" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112603.png" width="200" alt="ribbit"> <details>
 <summary>$\color{#293128}{\textsf{oomf \color{#E23009}or \color{#005c9e} family\color{#0A2824}listㅤ}}$</summary>
  <a href="https://github.com/transadori">hi papa</a>ㅤㅤ<a href="https://github.com/toewrestlergod3000">fatty</a>ㅤㅤ<a href="https://github.com/cme-o">hi cam</a>
  <a href="https://github.com/f1refist">big fans of ace</a>ㅤㅤ<a href="https://github.com/xaoxly">hi xao-chan</a>ㅤㅤ<a href="https://github.com/c-p3usion">hi clydi</a>
@@ -63,7 +63,7 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250" height="90">
 
-<img align="right" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="100" alt="ribbit"> <details>
+<img align="right" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="200" alt="ribbit"> <details>
 <summary>$\color{#293128}{\textsf{pony \color{#E23009}towns \color{#005c9e} awards\color{#0A2824}::ㅤ}}$</summary>
 <br>
 
