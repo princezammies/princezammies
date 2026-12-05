@@ -6,7 +6,7 @@
 
 <div align="center">
 
-$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
+$${\color{#E23009}art} \space {\color{#293128}credit} \space {\color{#0A2824}belongs to} \space {\color{#071919}@G_Nightzz} \space {\color{#F13006}on x}$$
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
 
