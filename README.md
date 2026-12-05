@@ -6,6 +6,10 @@
 
 <div align="center">
 
+  <table>
+    <tr>      
+      <td>
+        <div align="center">
 $${\color{#E23009}art} \space {\color{#293128}credit} \space {\color{#0A2824}belongs to} \space {\color{#071919}@G_Nightzz} \space {\color{#F13006}on x}$$
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
@@ -15,6 +19,7 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <div align="center">
 
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205164308.png" width="100">
+</table>
 
 <br>
 <br>
@@ -28,6 +33,10 @@ $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for
 
 <div align="center">
 
+  <table>
+    <tr>      
+      <td>
+        <div align="center">
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205111703.png" width="250">
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
@@ -39,6 +48,7 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <div align="center">
 
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205113950.png" width="100">
+</table>
 
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250" height="90">
