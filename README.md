@@ -23,24 +23,9 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110212.png" width="100">
 
 <br>
-<br>
 
-  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
-  <tr>
-    <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
-      <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112603.png" width="50%" height="auto" alt="image">  
-<td width="50%" valign="top" align="center" style="border: none;"> 
-
-<img src="https://file.garden/aw08Xdm52apO31hN/2a6d2c7af986ef082da2106bdccdb235.gif" width="30" alt="ribbit"> $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
-  <tr>
-    <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
-      <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="50%" height="auto" alt="image">  
-<td width="50%" valign="top" align="center" style="border: none;">
-
-ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/1000441263_pixian_ai.png" alt="Alt text" width="90">](https://httpspombunsstrawpage.straw.page) ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205113950.png" width="70" alt="ribbit">ㅤㅤㅤㅤㅤㅤㅤㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/1000441262_pixian_ai.png" alt="Alt text" width="90">](https://chiikawaop.atabook.org)
-</table>
-  <tr>
-    <td>
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250" height="90">
 
 <br>
 
