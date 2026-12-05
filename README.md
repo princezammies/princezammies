@@ -55,8 +55,6 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
 
-<br>
-
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250" height="90">
 
@@ -67,7 +65,8 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
  <a href="https://github.com/chalazias">hi chal</a>ㅤㅤ<a href="https://github.com/denguemon">HI JACKIEE</a>ㅤㅤ<a href="https://github.com/wumble">feet licker</a>
 </details>
 
-<br>
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250" height="90">
 
 <details>
 <summary>$\color{#293128}{\textsf{pony \color{#E23009}towns \color{#005c9e} awards\color{#0A2824}::ㅤ}}$</summary>
