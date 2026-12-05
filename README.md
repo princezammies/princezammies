@@ -48,7 +48,7 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
 
-$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
+$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$ <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="50" alt="ribbit">
 
 <div align="center">
 
