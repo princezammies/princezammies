@@ -1,6 +1,7 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=CATAL0G&label=ㅤRIBBITㅤ&color=AE8D8D&style=plastic)
+<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110212.png" width="50" alt="ribbit"> ![](https://komarev.com/ghpvc/?username=CATAL0G&label=ㅤRIBBITㅤ&color=AE8D8D&style=plastic) <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110131.png" width="50" alt="ribbit">
+
 
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205111649.png" width="250">
 
