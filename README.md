@@ -28,14 +28,6 @@ $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for
 <table>
   <tr>
     <td>
-<img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000439967_pixian_ai.png" width="250" height="auto" />
-
-<div align="center">
-ㅤㅤㅤㅤㅤㅤ<br>
-$${\color{#EFC566}wip}$$ $${\color{#FD584F}wip}$$ ㅤ $${\color{#4F285B}wip}$$ ㅤ $${\color{#17195E}wip}$$ $${\color{#F5995D}wip}$$ $${\color{#EFC566}wip}$$ </br>
-    </td>
-  </tr>
-</table>
 
 <br>
 <br>
