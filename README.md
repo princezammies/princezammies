@@ -20,11 +20,11 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 
 $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
   <tr>
+ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/1000441263_pixian_ai.png" alt="Alt text" width="90">](https://httpspombunsstrawpage.straw.page) ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205113950.png" width="70" alt="ribbit">ㅤㅤㅤㅤㅤㅤㅤㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/1000441262_pixian_ai.png" alt="Alt text" width="90">](https://chiikawaop.atabook.org)
+
     <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
       <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="50%" height="auto" alt="image">  
-<td width="50%" valign="top" align="center" style="border: none;"> 
-
-ㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/1000441263_pixian_ai.png" alt="Alt text" width="90">](https://httpspombunsstrawpage.straw.page) ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205113950.png" width="70" alt="ribbit">ㅤㅤㅤㅤㅤㅤㅤㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/1000441262_pixian_ai.png" alt="Alt text" width="90">](https://chiikawaop.atabook.org)
+<td width="50%" valign="top" align="center" style="border: none;">
 </table>
   <tr>
     <td>
