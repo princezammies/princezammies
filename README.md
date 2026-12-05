@@ -1,6 +1,6 @@
 <div align="center">
 
-<img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-f120-gradientmap.pro.png" width="200">
+<img align="left" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205111649.png" width="200">
 
 <div align="center">
 
