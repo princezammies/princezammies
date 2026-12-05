@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=CATAL0G&color=17195E&label=&style=flat)
+![](https://komarev.com/ghpvc/?username=CATAL0G&color=AE8D8D&label=&style=flat)
 
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205111649.png" width="250">
 
