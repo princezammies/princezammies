@@ -25,7 +25,7 @@ $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for
     <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
       <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="150%" height="auto" alt="image">  
 <td width="50%" valign="top" align="center" style="border: none;"> 
-<table>
+</table>
   <tr>
     <td>
 
