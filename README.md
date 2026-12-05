@@ -58,7 +58,7 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <br>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250" height="90">
 
 <details>
 <summary>$\color{#293128}{\textsf{oomf \color{#E23009}or \color{#005c9e} family\color{#0A2824}listㅤ}}$</summary>
