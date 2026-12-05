@@ -20,11 +20,11 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 
 $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
   <tr>
+[Atabook](https://chiikawaop.atabook.org)ㅤ<img src="https://file.garden/aw08Xdm52apO31hN/image-ad40-gradientmap.pro.png" width="30" alt="wolf">ㅤ[Strawpage](https://httpspombunsstrawpage.straw.page)
+
     <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
       <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="50%" height="auto" alt="image">  
 <td width="50%" valign="top" align="center" style="border: none;"> 
-
-[Atabook](https://chiikawaop.atabook.org)ㅤ<img src="https://file.garden/aw08Xdm52apO31hN/image-ad40-gradientmap.pro.png" width="30" alt="wolf">ㅤ[Strawpage](https://httpspombunsstrawpage.straw.page)
 </table>
   <tr>
     <td>
