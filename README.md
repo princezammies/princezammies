@@ -26,7 +26,7 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
       <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112603.png" width="50%" height="auto" alt="image">  
 <td width="50%" valign="top" align="center" style="border: none;"> 
 
-$${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
+<img src="https://file.garden/aw08Xdm52apO31hN/2a6d2c7af986ef082da2106bdccdb235.gif" width="30" alt="ribbit"> $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
   <tr>
     <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
       <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="50%" height="auto" alt="image">  
