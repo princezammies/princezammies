@@ -18,6 +18,7 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110212.png" width="100">
 
 <br>
+<br>
 
   <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
   <tr>
@@ -41,6 +42,7 @@ $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110131.png" width="100">
 
+<br>
 <br>
 
 <div align="center">
