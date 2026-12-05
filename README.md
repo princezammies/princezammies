@@ -81,4 +81,4 @@ $${\color{#E23009}@CATAL0G} \space {\color{#293128}and} \space {\color{#0A2824}@
 
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/1000441352_pixian_ai.png" width="350" height="100">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000441352_pixian_ai.png" width="350" height="auto">
