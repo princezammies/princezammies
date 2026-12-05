@@ -1,5 +1,7 @@
 <div align="center">
 
+![](https://komarev.com/ghpvc/?username=CATAL0G&color=17195E&label=&style=flat)
+
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205111649.png" width="250">
 
 <div align="center">
@@ -10,16 +12,30 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
 
-<br>
-<br>
-
-![](https://komarev.com/ghpvc/?username=CATAL0G&color=17195E&label=&style=flat)
-
-<br>
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
+  <tr>
+    <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
+      <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112603.png" width="150%" height="auto" alt="image">  
+<td width="50%" valign="top" align="center" style="border: none;"> 
 
 $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
 
 [Atabook](https://chiikawaop.atabook.org)ㅤ<img src="https://file.garden/aw08Xdm52apO31hN/image-ad40-gradientmap.pro.png" width="30" alt="wolf">ㅤ[Strawpage](https://httpspombunsstrawpage.straw.page)
+  <tr>
+    <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
+      <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="150%" height="auto" alt="image">  
+<td width="50%" valign="top" align="center" style="border: none;"> 
+<table>
+  <tr>
+    <td>
+<img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000439967_pixian_ai.png" width="250" height="auto" />
+
+<div align="center">
+ㅤㅤㅤㅤㅤㅤ<br>
+$${\color{#EFC566}wip}$$ $${\color{#FD584F}wip}$$ ㅤ $${\color{#4F285B}wip}$$ ㅤ $${\color{#17195E}wip}$$ $${\color{#F5995D}wip}$$ $${\color{#EFC566}wip}$$ </br>
+    </td>
+  </tr>
+</table>
 
 <br>
 <br>
