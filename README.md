@@ -48,6 +48,10 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
+
+<div align="center">
+
+<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205113950.png" width="100">
 </table>
 
 <div align="center">
