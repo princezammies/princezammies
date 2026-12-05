@@ -11,7 +11,7 @@
     <tr>      
       <td>
         <div align="center">
-$${\color{#E23009}art} \space {\color{#293128}credit} \space {\color{#0A2824}belongs to} \space {\color{#071919}@G_Nightzz} \space {\color{#F13006}on x}$$
+<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112603.png" width="50" alt="ribbit"> $${\color{#E23009}art} \space {\color{#293128}credit} \space {\color{#0A2824}belongs to} \space {\color{#071919}@G_Nightzz} \space {\color{#F13006}on x}$$
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
 
