@@ -17,6 +17,8 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110212.png" width="100">
 
+<br>
+
   <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; border: none;">
   <tr>
     <td width="70%" valign="middle" align="center" style="border: none; padding-right: 15px;">
@@ -34,10 +36,11 @@ $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for
   <tr>
     <td>
 
+<br>
+
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110131.png" width="100">
 
-<br>
 <br>
 
 <div align="center">
