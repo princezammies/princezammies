@@ -2,6 +2,10 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=ㅤRIBBITㅤ&color=AE8D8D&style=plastic)
 
+  <table>
+    <tr>      
+      <td>
+        <div align="center">
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205111649.png" width="250">
 
 <div align="center">
@@ -11,6 +15,7 @@ $${\color{#E23009}art} \space {\color{#293128}credit} \space {\color{#0A2824}bel
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
 
 $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
+</table>
 
 <br>
 
