@@ -9,11 +9,8 @@ still a wip
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul316_20261206182354.png" width="300">
 
 <br>
-<br>
 
-$${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
-
-[<img src="https://file.garden/aw08Xdm52apO31hN/1000441263_pixian_ai.png" alt="Alt text" width="90">](https://httpspombunsstrawpage.straw.page) ㅤㅤㅤㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/1000441262_pixian_ai.png" alt="Alt text" width="90">](https://chiikawaop.atabook.org)
+[𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org) <br>ㅤㅤㅤㅤㅤㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page) 
 
 <div align="center">
 <details>
