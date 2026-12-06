@@ -6,7 +6,7 @@ still a wip
 
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul316_20261206182354.png" width="300">
+<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul316_20261206182354.png" width="350">
 
 <br>
 <br>
