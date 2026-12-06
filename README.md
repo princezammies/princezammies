@@ -53,4 +53,4 @@ hello, uh im a nice person and i dont bite basically im oke w c+h/cuds. im not m
 <br>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/image-2fe6-gradientmap.pro.png" width="150">
+<img src="https://file.garden/aw08Xdm52apO31hN/image-2fe6-gradientmap.pro.png" width="90">
