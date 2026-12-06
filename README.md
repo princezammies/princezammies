@@ -35,7 +35,7 @@ still a wip
 <br>
 
 $${\color{#E23009}@CATAL0G} \space {\color{#293128}and} \space {\color{#0A2824}@URAHARA-KI} \space {\color{#071919}is my} \space {\color{#F13006}old user.}$$
-</detail>
+</details>
 
 <details>
 <summary>$\color{#293128}{\textsf{information \color{#E23009}about \color{#005c9e} me\color{#0A2824}::ㅤ}}$</summary>
