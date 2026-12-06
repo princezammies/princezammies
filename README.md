@@ -13,6 +13,9 @@ still a wip
 
 [𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org) <br>ㅤㅤㅤㅤㅤㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page) 
 
+<br>
+<br>
+
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-94fd-gradientmap.pro.png" width="250">
 
 <div align="center">
