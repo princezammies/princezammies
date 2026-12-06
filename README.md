@@ -1,59 +1,14 @@
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110212.png" width="50" alt="ribbit"> ![](https://komarev.com/ghpvc/?username=CATAL0G&label=ㅤRIBBITㅤ&color=AE8D8D&style=plastic) <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110131.png" width="50" alt="ribbit">
-
-
-<img align="left" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205111649.png" width="250">
+![](https://komarev.com/ghpvc/?username=CATAL0G&label=ㅤRIBBITㅤ&color=AE8D8D&style=plastic)
 
 <div align="center">
 
-  <table>
-    <tr>      
-      <td>
-        <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112603.png" width="50" alt="ribbit"> $${\color{#E23009}art} \space {\color{#293128}credit} \space {\color{#0A2824}belongs to} \space {\color{#071919}@G_Nightzz} \space {\color{#F13006}on x}$$
-
-$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
-
-$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
-
-<div align="center">
-
-<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205164308.png" width="100">
-</table>
-
-<br>
-<br>
-
-<div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205110341.png" width="100">
-<br>
+wip lmfao😭😭
 
 $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
 
 [<img src="https://file.garden/aw08Xdm52apO31hN/1000441263_pixian_ai.png" alt="Alt text" width="90">](https://httpspombunsstrawpage.straw.page) ㅤㅤㅤㅤㅤ[<img src="https://file.garden/aw08Xdm52apO31hN/1000441262_pixian_ai.png" alt="Alt text" width="90">](https://chiikawaop.atabook.org)
-
-<br>
-<br>
-
-<div align="center">
-
-<img align="right" src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205111703.png" width="250">
-
-  <table>
-    <tr>      
-      <td>
-        <div align="center">
-$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
-
-$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$
-
-$${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \space {\color{#071919}wip} \space {\color{#F13006}wip}$$ <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul312_20261205112806.png" width="50" alt="ribbit">
-
-<div align="center">
-
-<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul315_20261205113950.png" width="100">
-</table>
 
 <div align="center">
 <details>
@@ -62,8 +17,6 @@ $${\color{#E23009}wip} \space {\color{#293128}wip} \space {\color{#0A2824}wip} \
  <a href="https://github.com/f1refist">big fans of ace</a>ㅤㅤ<a href="https://github.com/xaoxly">hi xao-chan</a>ㅤㅤ<a href="https://github.com/c-p3usion">hi clydi</a>
  <a href="https://github.com/chalazias">hi chal</a>ㅤㅤ<a href="https://github.com/denguemon">HI JACKIEE</a>ㅤㅤ<a href="https://github.com/wumble">feet licker</a>
 </details>
-
-<img src="https://file.garden/aw08Xdm52apO31hN/1000441348_pixian_ai.png" width="250" height="90">
 
 <details>
 <summary>$\color{#293128}{\textsf{pony \color{#E23009}towns \color{#005c9e} awards\color{#0A2824}::ㅤ}}$</summary>
