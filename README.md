@@ -4,7 +4,7 @@
 
 <div align="center">
 
-wip lmfao😭😭
+<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul316_20261206182354.png" width="300">
 
 $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
 
