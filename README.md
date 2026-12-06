@@ -12,6 +12,8 @@ still a wip
 <br>
 
 [𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org) <br>ㅤㅤㅤㅤㅤㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page) 
+<br>
+[𝐂𝐫𝐞𝐝𝐢𝐭](https://x.com/XIMI000101010)
 
 <br>
 <br>
