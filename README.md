@@ -36,3 +36,10 @@ still a wip
 
 $${\color{#E23009}@CATAL0G} \space {\color{#293128}and} \space {\color{#0A2824}@URAHARA-KI} \space {\color{#071919}is my} \space {\color{#F13006}old user.}$$
 </detail>
+
+<details>
+<summary>$\color{#293128}{\textsf{information \color{#E23009}about \color{#005c9e} me\color{#0A2824}::ㅤ}}$</summary>
+<br>
+
+hello, uh im a nice person and i dont bite basically im oke w c+h/cuds. im not much of talkative person but meh, im always afk so w2i me ( slow respon / late resp ). please, do not act weird to me bcz im uncomfortable w it oke?. please, do not copy my skins or my style.
+</details>
