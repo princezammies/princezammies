@@ -2,9 +2,13 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=ㅤRIBBITㅤ&color=AE8D8D&style=plastic)
 
+still a wip
+
 <div align="center">
 
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul316_20261206182354.png" width="300">
+
+<br>
 
 $${\color{#E23009}click} \space {\color{#293128}here} \space {\color{#0A2824}for} \space {\color{#071919}links} \space {\color{#F13006}!}$$
 
