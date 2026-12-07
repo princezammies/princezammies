@@ -63,5 +63,4 @@
 </details>
 
 <div align="center">
-
 <img src="https://file.garden/aw08Xdm52apO31hN/image-efb3-gradientmap.pro.png" width="350">
