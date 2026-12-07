@@ -26,6 +26,16 @@
 
 <sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
 
+<br>
+
+<div align="center">
+
+<img src="https://file.garden/aw08Xdm52apO31hN/image-7706-gradientmap.pro.png" width="95">
+
+<sub> mmm.. chicken.. drools.. </sub>
+
+<br>
+
 <div align="center">
 <details>
 <summary><sub> oomfs/family list</sub></summary>
