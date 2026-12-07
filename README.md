@@ -2,14 +2,15 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=ㅤRIBBITㅤ&color=84D92C&style=plastic)
 
-still a wip
-
-<div align="center">
-
-<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul316_20261206182354.png" width="350">
+<img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-36a8-gradientmap.pro.png" width="250">
 
 <br>
+
+<sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
+
 <br>
+
+<sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
 
 [𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org) <br>ㅤㅤㅤㅤㅤㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page) 
 <br>
