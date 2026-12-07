@@ -6,11 +6,11 @@
 
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-36a8-gradientmap.pro.png" width="250">
 
-<sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
-<sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
-<sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
 <sub>[𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org)ㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page)
 ㅤ[𝐂𝐫𝐞𝐝𝐢𝐭](https://x.com/Heistuan)</sub>
@@ -20,11 +20,11 @@
 
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-221e-gradientmap.pro.png" width="250">
 
-<sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
-<sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
-<sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
 <br>
 
