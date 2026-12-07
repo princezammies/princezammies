@@ -6,11 +6,11 @@
 
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-36a8-gradientmap.pro.png" width="250">
 
-<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤand keepㅤ\color{#EF5450}youㅤ\color{#803557}whistlingㅤ\color{#3E235C}...ㅤ}}$</sub>
 
-<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤkeep meㅤ\color{#EF5450}on fireㅤ\color{#803557}keep meㅤ\color{#3E235C}on fireㅤ}}$</sub>
 
-<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤi'llㅤ\color{#EF5450}beㅤ\color{#803557}alright!ㅤ\color{#3E235C}...ㅤ}}$</sub>
 
 <sub>[𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org)ㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page)
 ㅤ[𝐂𝐫𝐞𝐝𝐢𝐭](https://x.com/Heistuan)</sub>
@@ -20,11 +20,11 @@
 
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-221e-gradientmap.pro.png" width="250">
 
-<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤkeep meㅤ\color{#EF5450}on Fire, ㅤ\color{#803557}i'll beㅤ\color{#3E235C}alright!ㅤ}}$</sub>
 
-<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤi'llㅤ\color{#EF5450}beㅤ\color{#803557}jsutㅤ\color{#3E235C}fine!ㅤ}}$</sub>
 
-<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤintoㅤ\color{#EF5450}theㅤ\color{#803557}burningㅤ\color{#3E235C}gaze...ㅤ}}$</sub>
 
 <br>
 
