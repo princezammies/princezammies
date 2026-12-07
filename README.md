@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/IMG_20261207_210639_713.jpg" width="100">
-
-<sub> oke im gen gonna crash out. whoever give dis gimmick to me PLEASE MAKE YOUR EYES WIDER BRO LIKE -15 DNI NOT 15???? OMG BRO. </sub>
-
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=spawn&color=EEC967&style=plastic)
 
 <br>
