@@ -21,17 +21,17 @@ still a wip
 <div align="center">
 <details>
 <summary><sub> oomfs/family list</sub></summary>
- <a href="https://github.com/transadori">hi papa</a>ㅤㅤ<a href="https://github.com/toewrestlergod3000">fatty</a>ㅤㅤ<a href="https://github.com/cme-o">hi cam</a>
+<sub><a href="https://github.com/transadori">hi papa</a>ㅤㅤ<a href="https://github.com/toewrestlergod3000">fatty</a>ㅤㅤ<a href="https://github.com/cme-o">hi cam</a>
  <a href="https://github.com/f1refist">big fans of ace</a>ㅤㅤ<a href="https://github.com/xaoxly">hi xao-chan</a>ㅤㅤ<a href="https://github.com/c-p3usion">hi clydi</a>
- <a href="https://github.com/chalazias">hi chal</a>ㅤㅤ<a href="https://github.com/denguemon">HI JACKIEE</a>ㅤㅤ<a href="https://github.com/wumble">feet licker</a>
+ <a href="https://github.com/chalazias">hi chal</a>ㅤㅤ<a href="https://github.com/denguemon">HI JACKIEE</a>ㅤㅤ<a href="https://github.com/wumble">feet licker</a></sub>
 </details>
 
 <details>
 <summary><sub> ponytown awards</sub></summary>
 <br>
 
-[pt-stars](https://github.com/pt-stars)ㅤ[pt-fashion](https://github.com/pt-fashion)ㅤ[pt-relationships](https://github.com/pt-relationships)ㅤ[ponytownyumeshippers](https://github.com/ponytownyumeshippers)ㅤ[pt-heavyfictkin](https://github.com/pt-heavyfictkin)ㅤ[ponytowns-rewards](https://github.com/Ponytowns-rewards)
-[pt-everypony](https://github.com/pt-everypony)ㅤ[marvelous-pt](https://github.com/marvelous-pt)ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST)
+<sub>[pt-stars](https://github.com/pt-stars)ㅤ[pt-fashion](https://github.com/pt-fashion)ㅤ[pt-relationships](https://github.com/pt-relationships)ㅤ[ponytownyumeshippers](https://github.com/ponytownyumeshippers)ㅤ[pt-heavyfictkin](https://github.com/pt-heavyfictkin)ㅤ[ponytowns-rewards](https://github.com/Ponytowns-rewards)
+[pt-everypony](https://github.com/pt-everypony)ㅤ[marvelous-pt](https://github.com/marvelous-pt)ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST)</sub>
 <br>
 
 <sub> @URAHARA-KI and @CATAL0G is my old user</sub>
