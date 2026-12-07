@@ -4,11 +4,7 @@
 
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-36a8-gradientmap.pro.png" width="250">
 
-<br>
-
 <sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
-
-<br>
 
 <sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
 
