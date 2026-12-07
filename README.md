@@ -2,7 +2,11 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=ㅤRIBBITㅤ&color=84D92C&style=plastic)
 
+<br>
+
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-36a8-gradientmap.pro.png" width="250">
+
+<sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
 
 <sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
 
