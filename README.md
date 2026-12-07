@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=CATAL0G&label=spawn&color=EF5450&style=plastic)
+![](https://komarev.com/ghpvc/?username=CATAL0G&label=spawn&color=EEC967&style=plastic)
 
 <br>
 
