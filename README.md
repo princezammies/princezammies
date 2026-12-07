@@ -41,7 +41,7 @@ still a wip
 <summary><sub> about me</sub></summary>
 <br>
 
-hello, uh im a nice person and i dont bite basically im oke w c+h/cuds. im not much of talkative person but meh, im always afk so w2i me ( slow respon / late resp ). please, do not act weird to me bcz im uncomfortable w it oke?. please, do not copy my skins or my style.
+<sub> hello, uh im a nice person and i dont bite basically im oke w c+h/cuds. im not much of talkative person but meh, im always afk so w2i me ( slow respon / late resp ). please, do not act weird to me bcz im uncomfortable w it oke?. please, do not copy my skins or my style.</sub>
 </details>
 
 <br>
