@@ -12,9 +12,8 @@
 
 <sub>$\color{#29d9be}{\textsf{ㅤwipㅤ\color{#0099ad}wipㅤ\color{#005c9e}wipㅤ\color{#002e91}wipㅤ}}$</sub>
 
-[𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org) <br>ㅤㅤㅤㅤㅤㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page) 
-<br>
-[𝐂𝐫𝐞𝐝𝐢𝐭](https://x.com/XIMI000101010)
+<sub>[𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org) [𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page)
+[𝐂𝐫𝐞𝐝𝐢𝐭](https://x.com/XIMI000101010)</sub>
 
 <br>
 <br>
