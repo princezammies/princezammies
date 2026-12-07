@@ -22,7 +22,7 @@
 
 <sub>$\color{#EEC967}{\textsf{ㅤkeep meㅤ\color{#EF5450}on Fire, ㅤ\color{#803557}i'll beㅤ\color{#3E235C}alright!ㅤ}}$</sub>
 
-<sub>$\color{#EEC967}{\textsf{ㅤi'llㅤ\color{#EF5450}beㅤ\color{#803557}jsutㅤ\color{#3E235C}fine!ㅤ}}$</sub>
+<sub>$\color{#EEC967}{\textsf{ㅤi'llㅤ\color{#EF5450}beㅤ\color{#803557}justㅤ\color{#3E235C}fine!ㅤ}}$</sub>
 
 <sub>$\color{#EEC967}{\textsf{ㅤintoㅤ\color{#EF5450}theㅤ\color{#803557}burningㅤ\color{#3E235C}gaze...ㅤ}}$</sub>
 
