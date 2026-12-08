@@ -11,7 +11,7 @@
 <sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
 <sub>[𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org)ㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page)
-ㅤ[𝐂𝐫𝐞𝐝𝐢𝐭](https://x.com/Heistuan)</sub>
+ㅤ[𝐝𝐢𝐬𝐜𝐨𝐫𝐝](https://discord.com/chiikawaop)</sub>
 
 <sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
