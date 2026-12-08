@@ -2,7 +2,7 @@
 
 <img src="https://file.garden/aw08Xdm52apO31hN/ee0ab75de197905ca7ed033abe0c95b7.gif" width="300" height="90">
 
-![](https://komarev.com/ghpvc/?username=CATAL0G&label=spawn&color=EEC967&style=plastic)
+![](https://komarev.com/ghpvc/?username=CATAL0G&label=DARKNESS&color=00000&style=plastic)
 
 <sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
