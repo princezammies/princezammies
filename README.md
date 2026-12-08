@@ -15,6 +15,11 @@
 
 <sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
+<br>
+
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000442906_pixian_ai.png" width="100">
+
 <div align="center">
 <details>
 <summary><sub> oomfs/family list</sub></summary>
@@ -41,3 +46,6 @@
 
 <sub> hello, uh im a nice person and i dont bite basically im oke w c+h/cuds. im not much of talkative person but meh, im always afk so w2i me ( slow respon / late resp ). please, do not act weird to me bcz im uncomfortable w it oke?. please, do not copy my skins or my style.</sub>
 </details>
+
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/05d74e6228a47159313fa6aeee21c9dc.gif" width="300">
