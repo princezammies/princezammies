@@ -16,7 +16,7 @@
 <sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/1000442906_pixian_ai.png" width="100">
+<img src="https://file.garden/aw08Xdm52apO31hN/34c351e381b86e509108a933278ac145.gif" width="100">
 
 <div align="center">
 <details>
