@@ -49,7 +49,8 @@
 <br>
 
 <sub>[pt-stars](https://github.com/pt-stars)ㅤ[pt-fashion](https://github.com/pt-fashion)ㅤ[pt-relationships](https://github.com/pt-relationships)ㅤ[ponytownyumeshippers](https://github.com/ponytownyumeshippers)ㅤ[pt-heavyfictkin](https://github.com/pt-heavyfictkin)ㅤ[ponytowns-rewards](https://github.com/Ponytowns-rewards)
-[pt-everypony](https://github.com/pt-everypony)ㅤ[marvelous-pt](https://github.com/marvelous-pt)ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST)</sub>
+[pt-everypony](https://github.com/pt-everypony)ㅤ[marvelous-pt](https://github.com/marvelous-pt)ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST)
+[juminotown](https://github.com/juminotown) </sub>
 <br>
 
 <sub> @URAHARA-KI and @CATAL0G is my old user</sub>
