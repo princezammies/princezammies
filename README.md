@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/ee0ab75de197905ca7ed033abe0c95b7.gif" width="300">
+<img src="https://file.garden/aw08Xdm52apO31hN/ee0ab75de197905ca7ed033abe0c95b7.gif" width="300" height="90">
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=spawn&color=EEC967&style=plastic)
 
@@ -46,4 +46,4 @@
 </details>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/05d74e6228a47159313fa6aeee21c9dc.gif" width="300">
+<img src="https://file.garden/aw08Xdm52apO31hN/05d74e6228a47159313fa6aeee21c9dc.gif" width="350">
