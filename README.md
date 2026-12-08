@@ -2,8 +2,6 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=spawn&color=EEC967&style=plastic)
 
-<br>
-
 <sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
 <img align="center" src="https://file.garden/aw08Xdm52apO31hN/435ce65a6d77d902e78aa1d11128e8a6.jpg" width="250">
@@ -13,6 +11,7 @@
 <sub>[𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org)ㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page)
 ㅤ[𝐂𝐫𝐞𝐝𝐢𝐭](https://x.com/Heistuan)</sub>
 
+<sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
 <div align="center">
 <details>
