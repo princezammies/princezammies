@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/ee0ab75de197905ca7ed033abe0c95b7.gif" width="300" height="90">
-
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=DARKNESS&color=000000&style=plastic)
 
 <sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
 
-<img align="center" src="https://file.garden/aw08Xdm52apO31hN/1000443406_pixian_ai.png" width="250">
+<img align="center" src="https://file.garden/aw08Xdm52apO31hN/6bff2ff2ce932435b8aa2e9650299e06.jpg" width="250">
 
 <sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
 
@@ -14,9 +12,6 @@
 ㅤ[𝐜𝐫𝐞𝐝𝐢𝐭](https://x.com/_ke_da_ma)</sub>
 
 <sub>$\color{#EEC967}{\textsf{ㅤonly toㅤ\color{#EF5450}findㅤ\color{#803557}only toㅤ\color{#3E235C}find you outㅤ}}$</sub>
-
-<div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/34c351e381b86e509108a933278ac145.gif" width="70">
 
 <div align="center">
 <details>
@@ -47,7 +42,7 @@
 
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul318_20261209192804.png" width="100">
+<img src="https://file.garden/aw08Xdm52apO31hN/18d8d6b7d3e8d5662c9f46fce0e9f529.jpg" width="100">
 <br>
 
 <img src="https://file.garden/aw08Xdm52apO31hN/05d74e6228a47159313fa6aeee21c9dc.gif" width="350">
