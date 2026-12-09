@@ -11,7 +11,7 @@
 <sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
 
 <sub>[𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org)ㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page)
-ㅤ[𝐜𝐫𝐞𝐝𝐢𝐭](https://x.co/genkaida_)</sub>
+ㅤ[𝐜𝐫𝐞𝐝𝐢𝐭](https://x.com/genkaida_)</sub>
 
 <sub>$\color{#EEC967}{\textsf{ㅤonly toㅤ\color{#EF5450}findㅤ\color{#803557}only toㅤ\color{#3E235C}find you outㅤ}}$</sub>
 
