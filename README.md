@@ -6,7 +6,7 @@
 
 <sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
-<img align="center" src="https://file.garden/aw08Xdm52apO31hN/image-fd9e-gradientmap.pro.png" width="250">
+<img align="center" src="https://file.garden/aw08Xdm52apO31hN/c2c979ce4fe794ec309e2418f5c1b183.jpg" width="250">
 
 <sub>$\color{#EEC967}{\textsf{ㅤwipㅤ\color{#EF5450}wipㅤ\color{#803557}wipㅤ\color{#3E235C}wipㅤ}}$</sub>
 
