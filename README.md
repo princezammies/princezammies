@@ -6,7 +6,7 @@
 
 <sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
 
-<img align="center" src="https://file.garden/aw08Xdm52apO31hN/image-29ac-gradientmap.pro.png" width="250">
+<img align="center" src="https://file.garden/aw08Xdm52apO31hN/1000443406_pixian_ai.png" width="250">
 
 <sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
 
@@ -47,7 +47,7 @@
 
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/image-605b-gradientmap.pro.png" width="100">
+<img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul318_20261209192804.png" width="100">
 <br>
 
 <img src="https://file.garden/aw08Xdm52apO31hN/05d74e6228a47159313fa6aeee21c9dc.gif" width="350">
