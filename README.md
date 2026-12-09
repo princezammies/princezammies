@@ -46,4 +46,7 @@
 </details>
 
 <div align="center">
+
+<img src="https://file.garden/aw08Xdm52apO31hN/image-605b-gradientmap.pro.png" width="100">
+
 <img src="https://file.garden/aw08Xdm52apO31hN/05d74e6228a47159313fa6aeee21c9dc.gif" width="350">
