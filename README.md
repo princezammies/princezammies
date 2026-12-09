@@ -6,7 +6,7 @@
 
 <sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
 
-<img align="center" src="https://file.garden/aw08Xdm52apO31hN/c2c979ce4fe794ec309e2418f5c1b183.jpg" width="250">
+<img align="center" src="https://file.garden/aw08Xdm52apO31hN/image-29ac-gradientmap.pro.png" width="250">
 
 <sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
 
