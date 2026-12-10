@@ -12,8 +12,8 @@
 
 <sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
 
-<sub>[𝐀𝐭𝐚𝐛𝐨𝐨𝐤](https://chiikawaop.atabook.org)ㅤ[𝐒𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞](https://httpspombunsstrawpage.straw.page)
-ㅤ[𝐜𝐫𝐞𝐝𝐢𝐭](https://x.com/_ke_da_ma)</sub>
+<sub>[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://chiikawaop.atabook.org)ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://httpspombunsstrawpage.straw.page)
+ㅤ[𝐂𝐑𝐄𝐃𝐈𝐓](https://x.com/_ke_da_ma)</sub>
 
 <sub>$\color{#EEC967}{\textsf{ㅤonly toㅤ\color{#EF5450}findㅤ\color{#803557}only toㅤ\color{#3E235C}find you outㅤ}}$</sub> <img src="https://file.garden/aw08Xdm52apO31hN/76a28ce93454839e3e9bb3b3aba10668.gif" width="30" alt="sojolly">
 
