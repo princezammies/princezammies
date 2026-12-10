@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/1000443700_pixian_ai.png" width="450" height="95">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000443700_pixian_ai.png" width="450" height="90">
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=DARKNESS&color=000000&style=plastic)
 
