@@ -33,10 +33,3 @@
 
 <sub> hello, uh im a nice person and i dont bite basically im oke w c+h/cuds. im not much of talkative person but meh, im always afk so w2i me ( slow respon / late resp ). please, do not act weird to me bcz im uncomfortable w it oke?. please, do not copy my skins or my style.</sub>
 </details>
-
-<div align="center">
-
-<img src="https://file.garden/aw08Xdm52apO31hN/18d8d6b7d3e8d5662c9f46fce0e9f529.jpg" width="100">
-<br>
-
-<img src="https://file.garden/aw08Xdm52apO31hN/05d74e6228a47159313fa6aeee21c9dc.gif" width="350">
