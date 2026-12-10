@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="https://file.garden/aw08Xdm52apO31hN/1000443700_pixian_ai.png" width="450" height="150">
 
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-190a-gradientmap.pro.png" width="350">
