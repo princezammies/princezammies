@@ -2,9 +2,11 @@
 
 <img src="https://file.garden/aw08Xdm52apO31hN/1000443700_pixian_ai.png" width="450" height="100">
 
-![](https://komarev.com/ghpvc/?username=CATAL0G&label=DARKNESS&color=000000&style=plastic)
-
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-190a-gradientmap.pro.png" width="305">
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=CATAL0G&label=DARKNESS&color=000000&style=plastic)
 
 <img src="https://file.garden/aw08Xdm52apO31hN/c605330bc6be7ae0b29c370548583cac.gif" width="30" alt="sojolly"> <sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
 
