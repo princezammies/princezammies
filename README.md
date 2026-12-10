@@ -15,14 +15,6 @@
 
 <sub>$\color{#EEC967}{\textsf{ㅤonly toㅤ\color{#EF5450}findㅤ\color{#803557}only toㅤ\color{#3E235C}find you outㅤ}}$</sub> <img src="https://file.garden/aw08Xdm52apO31hN/76a28ce93454839e3e9bb3b3aba10668.gif" width="30" alt="sojolly">
 
-<div align="center">
-<details>
-<summary><sub> oomfs/family list</sub></summary>
-<sub><a href="https://github.com/transadori">hi papa</a>ㅤㅤ<a href="https://github.com/toewrestlergod3000">fatty</a>ㅤㅤ<a href="https://github.com/cme-o">hi cam</a>
- <a href="https://github.com/f1refist">big fans of ace</a>ㅤㅤ<a href="https://github.com/xaoxly">hi xao-chan</a>ㅤㅤ<a href="https://github.com/c-p3usion">hi clydi</a>
- <a href="https://github.com/chalazias">hi chal</a>ㅤㅤ<a href="https://github.com/denguemon">HI JACKIEE</a>ㅤㅤ<a href="https://github.com/wumble">feet licker</a></sub>
-</details>
-
 <details>
 <summary><sub> ponytown awards</sub></summary>
 <br>
