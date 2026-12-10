@@ -4,9 +4,9 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=DARKNESS&color=000000&style=plastic)
 
-<sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
+<img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-190a-gradientmap.pro.png" width="350">
 
-<img align="center" src="https://file.garden/aw08Xdm52apO31hN/6bff2ff2ce932435b8aa2e9650299e06.jpg" width="250">
+<sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
 
 <sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
 
