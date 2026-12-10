@@ -7,11 +7,11 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=DARKNESS&color=000000&style=plastic)
 
-<img src="https://file.garden/aw08Xdm52apO31hN/c605330bc6be7ae0b29c370548583cac.gif" width="30" alt="sojolly"> <sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
+<img src="https://file.garden/aw08Xdm52apO31hN/c605330bc6be7ae0b29c370548583cac.gif" width="40" alt="sojolly"> <sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
 
 <sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
 
-<sub>$\color{#EEC967}{\textsf{ㅤonly toㅤ\color{#EF5450}findㅤ\color{#803557}only toㅤ\color{#3E235C}find you outㅤ}}$</sub> <img src="https://file.garden/aw08Xdm52apO31hN/76a28ce93454839e3e9bb3b3aba10668.gif" width="30" alt="sojolly">
+<sub>$\color{#EEC967}{\textsf{ㅤonly toㅤ\color{#EF5450}findㅤ\color{#803557}only toㅤ\color{#3E235C}find you outㅤ}}$</sub> <img src="https://file.garden/aw08Xdm52apO31hN/76a28ce93454839e3e9bb3b3aba10668.gif" width="40" alt="sojolly">
 
 <sub>[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://chiikawaop.atabook.org)ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://httpspombunsstrawpage.straw.page)
 ㅤ[𝐂𝐑𝐄𝐃𝐈𝐓](https://x.com/SISHUILOE_1994)</sub>
