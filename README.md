@@ -11,10 +11,10 @@
 
 <sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
 
+<sub>$\color{#EEC967}{\textsf{ㅤonly toㅤ\color{#EF5450}findㅤ\color{#803557}only toㅤ\color{#3E235C}find you outㅤ}}$</sub> <img src="https://file.garden/aw08Xdm52apO31hN/76a28ce93454839e3e9bb3b3aba10668.gif" width="30" alt="sojolly">
+
 <sub>[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://chiikawaop.atabook.org)ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://httpspombunsstrawpage.straw.page)
 ㅤ[𝐂𝐑𝐄𝐃𝐈𝐓](https://x.com/_ke_da_ma)</sub>
-
-<sub>$\color{#EEC967}{\textsf{ㅤonly toㅤ\color{#EF5450}findㅤ\color{#803557}only toㅤ\color{#3E235C}find you outㅤ}}$</sub> <img src="https://file.garden/aw08Xdm52apO31hN/76a28ce93454839e3e9bb3b3aba10668.gif" width="30" alt="sojolly">
 
 <details>
 <summary><sub> ponytown awards</sub></summary>
