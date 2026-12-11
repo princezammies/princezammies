@@ -1,7 +1,7 @@
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/1000443700_pixian_ai.png" width="450" height="150">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000444096_pixian_ai.png" width="450" height="auto">
 
-<img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-190a-gradientmap.pro.png" width="350">
+<img align="right" src="https://file.garden/aw08Xdm52apO31hN/af19b42475c94b9fd1df7e381b0e88df.jpg" width="350">
 
 <div align="center">
 
@@ -36,7 +36,7 @@
 </details>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/1000443699_pixian_ai.png" width="200">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000444091_pixian_ai.png" width="200">
 
 <br>
 <br>
