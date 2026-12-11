@@ -22,9 +22,6 @@
 <sub>[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://chiikawaop.atabook.org)ㅤ✧ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://httpspombunsstrawpage.straw.page)
 </sub>
 
-<div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/1000444089_pixian_ai.png" width="100">
-
 <details>
 <summary><sub> ponytown awards</sub></summary>
 <br>
@@ -43,6 +40,9 @@
 
 <sub> hello, uh im a nice person and i dont bite basically im oke w c+h/cuds. im not much of talkative person but meh, im always afk so w2i me ( slow respon / late resp ). please, do not act weird to me bcz im uncomfortable w it oke?. please, do not copy my skins or my style.</sub>
 </details>
+
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000444089_pixian_ai.png" width="100">
 
 <div align="center">
 ———————————————
