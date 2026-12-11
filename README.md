@@ -22,6 +22,9 @@
 <sub>[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://chiikawaop.atabook.org)ㅤ✧ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://httpspombunsstrawpage.straw.page)
 </sub>
 
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000444089_pixian_ai.png" width="100">
+
 <details>
 <summary><sub> ponytown awards</sub></summary>
 <br>
