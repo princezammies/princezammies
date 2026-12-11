@@ -49,6 +49,3 @@
 <br>
 
 <img src="https://file.garden/aw08Xdm52apO31hN/1000444091_pixian_ai.png" width="200">
-
-<br>
-<br>
