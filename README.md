@@ -8,9 +8,6 @@
 
 <br>
 
-  <table>
-    <tr>      
-      <td>
 <div align="center">
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=DARKNESS&color=000000&style=plastic)
@@ -23,7 +20,6 @@
 
 <sub>[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://chiikawaop.atabook.org)ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://httpspombunsstrawpage.straw.page)
 ㅤ[𝐂𝐑𝐄𝐃𝐈𝐓](https://x.com/SISHUILOE_1994)</sub>
-</table>
 
 <details>
 <summary><sub> ponytown awards</sub></summary>
