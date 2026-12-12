@@ -8,6 +8,7 @@
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/af19b42475c94b9fd1df7e381b0e88df.jpg" width="279">
 
 <div align="center">
+
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul320_20261211145256.png" width="30" alt="schoolboy"> ![](https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic) <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul320_20261211145314.png" width="30" alt="schoolboy">
 
 <img src="https://file.garden/aw08Xdm52apO31hN/c605330bc6be7ae0b29c370548583cac.gif" width="35" alt="sojolly"> <sub>$\color{#AD9684}{\textsf{ㅤand JANE!ㅤ\color{#D2D6D9}you're earlyㅤ\color{#596F84}your life'sㅤ\color{#4D5059}work is dirtiedㅤ}}$</sub>
