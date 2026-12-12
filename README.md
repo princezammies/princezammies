@@ -13,7 +13,7 @@
 
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul320_20261211145256.png" width="30" alt="schoolboy"> ![](https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic) <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul320_20261211145314.png" width="30" alt="schoolboy">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/c605330bc6be7ae0b29c370548583cac.gif" width="40" alt="sojolly"> <sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
+<img src="https://file.garden/aw08Xdm52apO31hN/c605330bc6be7ae0b29c370548583cac.gif" width="35" alt="sojolly"> <sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
 
 <sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
 
