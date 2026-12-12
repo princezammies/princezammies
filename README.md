@@ -5,7 +5,7 @@
 ———————————————
 <br>
 
-<img align="right" src="https://file.garden/aw08Xdm52apO31hN/af19b42475c94b9fd1df7e381b0e88df.jpg" width="355">
+<img align="right" src="https://file.garden/aw08Xdm52apO31hN/af19b42475c94b9fd1df7e381b0e88df.jpg" width="279">
 
 <br>
 
