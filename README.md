@@ -13,11 +13,15 @@
 
 <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul320_20261211145256.png" width="30" alt="schoolboy"> ![](https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic) <img src="https://file.garden/aw08Xdm52apO31hN/Tak%20berjudul320_20261211145314.png" width="30" alt="schoolboy">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/c605330bc6be7ae0b29c370548583cac.gif" width="35" alt="sojolly"> <sub>$\color{#EEC967}{\textsf{ㅤand JANE!ㅤ\color{#EF5450}you're earlyㅤ\color{#803557}your life'sㅤ\color{#3E235C}work is dirtiedㅤ}}$</sub>
+<img src="https://file.garden/aw08Xdm52apO31hN/c605330bc6be7ae0b29c370548583cac.gif" width="35" alt="sojolly"> <sub>$\color{#AD9684}{\textsf{ㅤand JANE!ㅤ\color{#D2D6D9}you're earlyㅤ\color{#596F84}your life'sㅤ\color{#4D5059}work is dirtiedㅤ}}$</sub>
 
-<sub>$\color{#EEC967}{\textsf{ㅤthe FOOLSㅤ\color{#EF5450}Whoㅤ\color{#803557}adoreㅤ\color{#3E235C}youㅤ}}$</sub>
+<sub>$\color{#88A3AC}{\textsf{ㅤ4 the FOOLSㅤ\color{#7B6955}Whoㅤ\color{#AD9684}adoreㅤ\color{#D2D6D9}youㅤ}}$</sub>
 
-<sub>$\color{#EEC967}{\textsf{ㅤonly toㅤ\color{#EF5450}findㅤ\color{#803557}only toㅤ\color{#3E235C}find you outㅤ}}$</sub> <img src="https://file.garden/aw08Xdm52apO31hN/76a28ce93454839e3e9bb3b3aba10668.gif" width="40" alt="sojolly">
+<sub>$\color{#596F84}{\textsf{ㅤonly toㅤ\color{#4D5059}findㅤ\color{#88A3AC}only toㅤ\color{#7B6955}find you outㅤ}}$</sub> <img src="https://file.garden/aw08Xdm52apO31hN/76a28ce93454839e3e9bb3b3aba10668.gif" width="40" alt="sojolly">
+
+$${\color{#AD9684}insert info} \space {\color{#D2D6D9}insert info} \space {\color{#596F84}insert info} \space {\color{#4D5059} insert info} \space {\color{#88A3AC}insert info}$$
+
+$${\color{#7B6955}insert info} \space {\color{#AD9684}insert info} \space {\color{#D2D6D9}insert info} \space {\color{#596F84} insert info} \space {\color{#4D5059}insert info}$$
 
 <sub>[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://chiikawaop.atabook.org)ㅤ✧ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://httpspombunsstrawpage.straw.page)
 </sub>
