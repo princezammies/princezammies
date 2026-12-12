@@ -21,7 +21,7 @@
 
 <sub> $${\color{#AD9684}insert info} \space {\color{#D2D6D9}insert info} \space {\color{#596F84}insert info} \space {\color{#4D5059} insert info} \space {\color{#88A3AC}insert info}$$
 
-$${\color{#7B6955}insert info} \space {\color{#AD9684}insert info} \space {\color{#D2D6D9}insert info} \space {\color{#596F84} insert info} \space {\color{#4D5059}insert info}$$ <sub>
+<sub> $${\color{#7B6955}insert info} \space {\color{#AD9684}insert info} \space {\color{#D2D6D9}insert info} \space {\color{#596F84} insert info} \space {\color{#4D5059}insert info}$$ <sub>
 
 <sub>[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://chiikawaop.atabook.org)ㅤ✧ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://httpspombunsstrawpage.straw.page)
 </sub>
